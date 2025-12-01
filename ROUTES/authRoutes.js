@@ -3,7 +3,7 @@ const express = require('express');
 const {
   handleUpdateProfile,
   handleChangePassword,
-  handleDeleteAccount
+  handleDeleteAccount,
 } = require('../CONTROLLERS/authCtrl');
 
 const router = express.Router();
